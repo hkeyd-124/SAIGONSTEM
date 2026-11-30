@@ -1,0 +1,21 @@
+2026/11/30-14:10:26.267 1d70 Reusing MANIFEST D:\SAIGON STEM\ERPMain.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/11/30-14:10:26.268 1d70 Recovering log #45
+2026/11/30-14:10:26.272 1d70 Reusing old log D:\SAIGON STEM\ERPMain.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000045.log 
+2026/11/30-14:15:26.456 32e8 Level-0 table #49: started
+2026/11/30-14:15:26.461 32e8 Level-0 table #49: 14023 bytes OK
+2026/11/30-14:15:26.464 32e8 Delete type=0 #45
+2026/11/30-14:29:26.466 32e8 Level-0 table #51: started
+2026/11/30-14:29:26.480 32e8 Level-0 table #51: 16537 bytes OK
+2026/11/30-14:29:26.488 32e8 Delete type=0 #48
+2026/11/30-14:35:26.467 32e8 Level-0 table #53: started
+2026/11/30-14:35:26.480 32e8 Level-0 table #53: 14244 bytes OK
+2026/11/30-14:35:26.489 32e8 Delete type=0 #50
+2026/11/30-14:35:26.492 32e8 Compacting 4@0 + 1@1 files
+2026/11/30-14:35:26.506 32e8 Generated table #54@0: 6 keys, 6470 bytes
+2026/11/30-14:35:26.506 32e8 Compacted 4@0 + 1@1 files => 6470 bytes
+2026/11/30-14:35:26.508 32e8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/30-14:35:26.511 32e8 Delete type=2 #44
+2026/11/30-14:35:26.511 32e8 Delete type=2 #46
+2026/11/30-14:35:26.511 32e8 Delete type=2 #49
+2026/11/30-14:35:26.511 32e8 Delete type=2 #51
+2026/11/30-14:35:26.511 32e8 Delete type=2 #53
